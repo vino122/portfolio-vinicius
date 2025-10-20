@@ -271,3 +271,27 @@ section {
     opacity: 1;
     transform: translateY(0);
 }
+
+nav ul li a.active {
+    color: #4CAF50;
+    font-weight: bold;
+}
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 1000;
+}
+
+#projetos ul li:hover, #sobre ul li:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
